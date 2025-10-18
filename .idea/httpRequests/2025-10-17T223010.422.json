@@ -1,0 +1,16 @@
+{
+  "detail": [
+    {
+      "type": "uuid_parsing",
+      "loc": [
+        "path",
+        "user_id"
+      ],
+      "msg": "Input should be a valid UUID, invalid character: expected an optional prefix of `urn:uuid:` followed by [0-9a-fA-F-], found `p` at 36",
+      "input": "70fa5d85-4824-45de-ba98-3264bf485bep",
+      "ctx": {
+        "error": "invalid character: expected an optional prefix of `urn:uuid:` followed by [0-9a-fA-F-], found `p` at 36"
+      }
+    }
+  ]
+}

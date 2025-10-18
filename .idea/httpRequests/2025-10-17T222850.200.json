@@ -1,0 +1,13 @@
+[
+  {
+    "id": "ad80a4f3-50d6-4ca7-aae2-ab7302917166",
+    "first_name": "SEBASTIAN",
+    "last_name": "ATM",
+    "nickname": "cesarsebastiandev",
+    "gender": "MALE",
+    "roles": [
+      "SUPERADMIN",
+      "ADMIN"
+    ]
+  }
+]

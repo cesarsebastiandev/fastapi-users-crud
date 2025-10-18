@@ -1,0 +1,555 @@
+GET http://127.0.0.1:8000/api/v1/users
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/PyCharm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2025-10-17T231910.200.json
+
+###
+
+PATCH http://127.0.0.1:8000/api/v1/users/70fa5d85-4824-45de-ba98-3264bf485bef
+Content-Type: application/json
+Content-Length: 55
+User-Agent: IntelliJ HTTP Client/PyCharm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "first_name": "CARLOS",
+  "last_name": "MORALES"
+
+}
+
+<> 2025-10-17T231901.200.json
+
+###
+
+GET http://127.0.0.1:8000/api/v1/users
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/PyCharm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2025-10-17T231813.200.json
+
+###
+
+PATCH http://127.0.0.1:8000/api/v1/users/70fa5d85-4824-45de-ba98-3264bf485bef
+Content-Type: application/json
+Content-Length: 28
+User-Agent: IntelliJ HTTP Client/PyCharm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "first_name": "CARLOS"
+}
+
+<> 2025-10-17T231759.200.json
+
+###
+
+GET http://127.0.0.1:8000/api/v1/users
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/PyCharm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2025-10-17T231721.200.json
+
+###
+
+GET http://127.0.0.1:8000/api/v1/users
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/PyCharm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2025-10-17T231256.200.json
+
+###
+
+GET http://127.0.0.1:8000/api/v1/users
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/PyCharm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2025-10-17T225524.200.json
+
+###
+
+GET http://127.0.0.1:8000/api/v1/users
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/PyCharm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2025-10-17T225513.200.json
+
+###
+
+POST http://127.0.0.1:8000/api/v1/users
+Content-Type: application/json
+Content-Length: 138
+User-Agent: IntelliJ HTTP Client/PyCharm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "first_name": "MARCO ANTONIO",
+  "last_name": "GARCIA",
+  "nickname": "marquito",
+  "gender": "MALE",
+  "roles": ["ADMIN", "EDITOR"]
+}
+
+<> 2025-10-17T225502.200.json
+
+###
+
+GET http://127.0.0.1:8000/api/v1/users
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/PyCharm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2025-10-17T225448.200.json
+
+###
+
+DELETE http://127.0.0.1:8000/api/v1/users/70fa5d85-4824-45de-ba98-3264bf485bef
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/PyCharm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+content-length: 0
+
+<> 2025-10-17T225433.200.json
+
+###
+
+POST http://127.0.0.1:8000/api/v1/users
+Content-Type: application/json
+Content-Length: 138
+User-Agent: IntelliJ HTTP Client/PyCharm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "first_name": "MARCO ANTONIO",
+  "last_name": "GARCIA",
+  "nickname": "marquito",
+  "gender": "MALE",
+  "roles": ["ADMIN", "EDITOR"]
+}
+
+<> 2025-10-17T225332.200.json
+
+###
+
+GET http://127.0.0.1:8000/api/v1/users
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/PyCharm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2025-10-17T225316.200.json
+
+###
+
+GET http://127.0.0.1:8000/api/v1/users
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/PyCharm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2025-10-17T225213.200.json
+
+###
+
+POST http://127.0.0.1:8000/api/v1/users
+Content-Type: application/json
+Content-Length: 138
+User-Agent: IntelliJ HTTP Client/PyCharm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "first_name": "MARCO ANTONIO",
+  "last_name": "GARCIA",
+  "nickname": "marquito",
+  "gender": "MALE",
+  "roles": ["ADMIN", "EDITOR"]
+}
+
+<> 2025-10-17T225159.200.json
+
+###
+
+POST http://127.0.0.1:8000/api/v1/users
+Content-Type: application/json
+Content-Length: 138
+User-Agent: IntelliJ HTTP Client/PyCharm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "first_name": "MARCO ANTONIO",
+  "last_name": "GARCIA",
+  "nickname": "marquito",
+  "gender": "MALE",
+  "roles": ["ADMIN", "EDITOR"]
+}
+
+<> 2025-10-17T225137.200.json
+
+###
+
+GET http://127.0.0.1:8000/api/v1/users
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/PyCharm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2025-10-17T225116.200.json
+
+###
+
+GET http://127.0.0.1:8000/api/v1/users
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/PyCharm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2025-10-17T225114.200.json
+
+###
+
+GET http://127.0.0.1:8000/api/v1/users
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/PyCharm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2025-10-17T224848.200.json
+
+###
+
+GET http://127.0.0.1:8000/api/v1/healthy
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/PyCharm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2025-10-17T224844.200.json
+
+###
+
+GET http://127.0.0.1:8000/api/v1/users
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/PyCharm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2025-10-17T224430.200.json
+
+###
+
+DELETE http://127.0.0.1:8000/api/v1/users/70fa5d85-4824-45de-ba98-3264bf485bea
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/PyCharm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+content-length: 0
+
+<> 2025-10-17T224416.404.json
+
+###
+
+DELETE http://127.0.0.1:8000/api/v1/users/70fa5d85-4824-45de-ba98-3264bf485bef
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/PyCharm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+content-length: 0
+
+<> 2025-10-17T224404.200.json
+
+###
+
+GET http://127.0.0.1:8000/api/v1/users
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/PyCharm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2025-10-17T224315.200.json
+
+###
+
+POST http://127.0.0.1:8000/api/v1/users
+Content-Type: application/json
+Content-Length: 138
+User-Agent: IntelliJ HTTP Client/PyCharm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "first_name": "MARCO ANTONIO",
+  "last_name": "GARCIA",
+  "nickname": "marquito",
+  "gender": "MALE",
+  "roles": ["ADMIN", "EDITOR"]
+}
+
+<> 2025-10-17T223120.200.json
+
+###
+
+POST http://127.0.0.1:8000/api/v1/users
+Content-Type: application/json
+Content-Length: 105
+User-Agent: IntelliJ HTTP Client/PyCharm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "last_name": "GARCIA",
+  "nickname": "marquito",
+  "gender": "MALE",
+  "roles": ["ADMIN", "EDITOR"]
+}
+
+<> 2025-10-17T223055.422.json
+
+###
+
+GET http://127.0.0.1:8000/api/v1/users/70fa5d85-4824-45de-ba98-3264bf485bea
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/PyCharm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2025-10-17T223021.404.json
+
+###
+
+GET http://127.0.0.1:8000/api/v1/users/70fa5d85-4824-45de-ba98-3264bf485bep
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/PyCharm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2025-10-17T223010.422.json
+
+###
+
+GET http://127.0.0.1:8000/api/v1/users/70fa5d85-4824-45de-ba98-3264bf485bef
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/PyCharm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2025-10-17T222955.200.json
+
+###
+
+GET http://127.0.0.1:8000/api/v1/users
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/PyCharm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2025-10-17T222916.200.json
+
+###
+
+POST http://127.0.0.1:8000/api/v1/users
+Content-Type: application/json
+Content-Length: 138
+User-Agent: IntelliJ HTTP Client/PyCharm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "first_name": "MARCO ANTONIO",
+  "last_name": "GARCIA",
+  "nickname": "marquito",
+  "gender": "MALE",
+  "roles": ["ADMIN", "EDITOR"]
+}
+
+<> 2025-10-17T222910.200.json
+
+###
+
+GET http://127.0.0.1:8000/api/v1/users
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/PyCharm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2025-10-17T222850.200.json
+
+###
+
+GET http://127.0.0.1:8000/api/v1/users/70fa5d85-4824-45de-ba98-3264bf485bef
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/PyCharm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2025-10-17T222649.404.json
+
+###
+
+GET http://127.0.0.1:8000/api/v1/users
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/PyCharm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2025-10-17T222620.200.json
+
+###
+
+POST http://127.0.0.1:8000/api/v1/users
+Content-Type: application/json
+Content-Length: 112
+User-Agent: IntelliJ HTTP Client/PyCharm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "first_name": "MARCO ANTONIO",
+  "last_name": "GARCIA",
+  "gender": "MALE",
+  "roles": ["ADMIN", "EDITOR"]
+}
+
+<> 2025-10-17T222036.422.json
+
+###
+
+GET http://127.0.0.1:8000/api/v1/users
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/PyCharm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2025-10-17T221702.200.json
+
+###
+
+POST http://127.0.0.1:8000/api/v1/users
+Content-Type: application/json
+Content-Length: 138
+User-Agent: IntelliJ HTTP Client/PyCharm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "first_name": "MARCO ANTONIO",
+  "last_name": "GARCIA",
+  "nickname": "marquito",
+  "gender": "MALE",
+  "roles": ["ADMIN", "EDITOR"]
+}
+
+<> 2025-10-17T221631.200.json
+
+###
+
+GET http://127.0.0.1:8000/api/v1/users
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/PyCharm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2025-10-17T220311.200.json
+
+###
+
+GET http://127.0.0.1:8000/api/v1/healthy
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/PyCharm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2025-10-17T205820.200.json
+
+###
+
+GET http://127.0.0.1:8000/api/v1/healthy
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/PyCharm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2025-10-17T205813.404.json
+
+###
+
+GET http://127.0.0.1:8000
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/PyCharm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2025-10-17T205540.200.json
+
+###
+
+GET http://127.0.0.1:8000/api/v1/ping
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/PyCharm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2025-10-17T205519.200.json
+
+###
+
+GET http://127.0.0.1:8000/api/v1/ping
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/PyCharm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2025-10-17T205517.200.json
+
+###
+
+GET http://127.0.0.1:8000/api/v1/ping
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/PyCharm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2025-10-17T205516.200.json
+
+###
+
+GET http://127.0.0.1:8000/api/v1/ping
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/PyCharm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2025-10-17T205503.404.json
+
+###
+
+GET http://127.0.0.1:8000/hello/Sebastian
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/PyCharm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2025-10-17T205320.200.json
+
+###
+
+GET http://127.0.0.1:8000
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/PyCharm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2025-10-17T204522.200.json
+
+###
+
+GET http://127.0.0.1:8000
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/PyCharm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2025-10-17T204511.200.json
+
+###
+
+GET http://127.0.0.1:8000/hello/Sebastian
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/PyCharm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2025-10-17T204448.200.json
+
+###
+
+GET http://127.0.0.1:8000
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/PyCharm 2025.2.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2025-10-17T204432.200.json
+
+###
+

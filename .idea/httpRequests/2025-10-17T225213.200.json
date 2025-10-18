@@ -1,0 +1,57 @@
+[
+  {
+    "id": "70fa5d85-4824-45de-ba98-3264bf485bef",
+    "first_name": "SEBASTIAN",
+    "last_name": "ATM",
+    "nickname": "cesarsebastiandev",
+    "gender": "MALE",
+    "roles": [
+      "SUPERADMIN",
+      "ADMIN"
+    ]
+  },
+  {
+    "id": "70fa5d85-4824-45de-ba98-3264bf485bea",
+    "first_name": "CESAR",
+    "last_name": "ATM",
+    "nickname": "cesarsebastiandev",
+    "gender": "MALE",
+    "roles": [
+      "SUPERADMIN",
+      "ADMIN"
+    ]
+  },
+  {
+    "id": "70fa5d85-4824-45de-ba98-3264bf485beb",
+    "first_name": "ANTONIO",
+    "last_name": "ATM",
+    "nickname": "cesarsebastiandev",
+    "gender": "MALE",
+    "roles": [
+      "SUPERADMIN",
+      "ADMIN"
+    ]
+  },
+  {
+    "id": "a25dba87-8765-466c-93e0-6e8017354960",
+    "first_name": "MARCO ANTONIO",
+    "last_name": "GARCIA",
+    "nickname": "marquito",
+    "gender": "MALE",
+    "roles": [
+      "ADMIN",
+      "EDITOR"
+    ]
+  },
+  {
+    "id": "a25dba87-8765-466c-93e0-6e8017354960",
+    "first_name": "MARCO ANTONIO",
+    "last_name": "GARCIA",
+    "nickname": "marquito",
+    "gender": "MALE",
+    "roles": [
+      "ADMIN",
+      "EDITOR"
+    ]
+  }
+]

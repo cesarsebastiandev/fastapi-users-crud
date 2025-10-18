@@ -1,0 +1,38 @@
+# Test your FastAPI endpoints
+
+GET http://127.0.0.1:8000/api/v1/healthy
+Accept: application/json
+
+### Get all users
+GET http://127.0.0.1:8000/api/v1/users
+Accept: application/json
+
+### Create a new user
+POST http://127.0.0.1:8000/api/v1/users
+Content-Type: application/json
+
+{
+  "first_name": "MARCO ANTONIO",
+  "last_name": "GARCIA",
+  "nickname": "marquito",
+  "gender": "MALE",
+  "roles": ["ADMIN", "EDITOR"]
+}
+
+### Get user by id
+GET http://127.0.0.1:8000/api/v1/users/70fa5d85-4824-45de-ba98-3264bf485bef
+Accept: application/json
+
+### Delete user by id
+DELETE http://127.0.0.1:8000/api/v1/users/70fa5d85-4824-45de-ba98-3264bf485bef
+Accept: application/json
+
+### Edit user by id
+PATCH http://127.0.0.1:8000/api/v1/users/70fa5d85-4824-45de-ba98-3264bf485bef
+Content-Type: application/json
+
+{
+  "first_name": "CARLOS",
+  "last_name": "MORALES"
+
+}

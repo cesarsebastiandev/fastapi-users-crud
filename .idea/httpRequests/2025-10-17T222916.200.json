@@ -1,0 +1,24 @@
+[
+  {
+    "id": "70fa5d85-4824-45de-ba98-3264bf485bef",
+    "first_name": "SEBASTIAN",
+    "last_name": "ATM",
+    "nickname": "cesarsebastiandev",
+    "gender": "MALE",
+    "roles": [
+      "SUPERADMIN",
+      "ADMIN"
+    ]
+  },
+  {
+    "id": "d14f5c13-783d-499a-8df4-dc2f06274d3b",
+    "first_name": "MARCO ANTONIO",
+    "last_name": "GARCIA",
+    "nickname": "marquito",
+    "gender": "MALE",
+    "roles": [
+      "ADMIN",
+      "EDITOR"
+    ]
+  }
+]

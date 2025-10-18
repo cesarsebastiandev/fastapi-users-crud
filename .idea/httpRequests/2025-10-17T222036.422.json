@@ -1,0 +1,21 @@
+{
+  "detail": [
+    {
+      "type": "missing",
+      "loc": [
+        "body",
+        "nickname"
+      ],
+      "msg": "Field required",
+      "input": {
+        "first_name": "MARCO ANTONIO",
+        "last_name": "GARCIA",
+        "gender": "MALE",
+        "roles": [
+          "ADMIN",
+          "EDITOR"
+        ]
+      }
+    }
+  ]
+}
